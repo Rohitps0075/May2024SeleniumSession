@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="TestNGRegression" verbose="3" thread-count="3" parallel="tests">
+
+	<test name="LoginTest">
+		<parameter name="url"
+			value="https://naveenautomationlabs.com/opencart/index.php?route=account/login" />
+		<parameter name="browserName" value="edge" />
+		<classes>
+			<class name="Practice.LoginTest" />
+		</classes>
+	</test>
+
+	<test name="GoogleTest">
+		<parameter name="url" value="https://www.google.com/" />
+		<parameter name="browserName" value="chrome" />
+		<classes>
+			<class name="Practice.GoogleTest" />
+		</classes>
+	</test>
+
+	<test name="DataProvider">
+		<parameter name="url"
+			value="https://naveenautomationlabs.com/opencart/index.php?route=account/login" />
+		<parameter name="browserName" value="edge" />
+		<classes>
+			<class name="Practice.dataProviderConcept" />
+		</classes>
+	</test>
+
+</suite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="TestNG Regression Suite" verbose="5" thread-count="3" parallel="tests" > <!-- verbose will take 1 to 10 if we select 1 then very minmum logs will be prvided in the console so always use 3 or more so that we can see more logs -->
+
+
+	<test name="Open Cart Test"> 
+	<parameter name="url" value="https://naveenautomationlabs.com/opencart/index.php?route=account/login" /> 
+	<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="UITest.OpencartLoginPageTest" />
+		</classes>
+	</test>
+
+</suite>
